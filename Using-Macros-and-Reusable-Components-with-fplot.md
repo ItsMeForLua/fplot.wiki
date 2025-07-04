@@ -1,4 +1,4 @@
-# Using Macros and Reusable Components with Fplot
+# Using Macros and Reusable Components with fplot
 
 A key advantage of using a programmatic plotting library like `fplot` is the ability to create reusable, composable components. This page explains the difference between Gnuplot's native macros and the more flexible approach of using Fennel (or Lua) to manage your plotting..  
 
