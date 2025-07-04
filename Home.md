@@ -6,29 +6,29 @@
 
 If you're new to `fplot`, here are a few pages to get you up and running:
 
-- [**Installation**](P2Wiki.md)**:** Learn how to install `fplot` and its dependencies.
+- [**Installation**](https://github.com/ItsMeForLua/fplot/wiki/Installation)**:** Learn how to install `fplot` and its dependencies.
 
-- [**Getting Started Tutorial**](P3Wiki.md)**:** A step-by-step guide to creating your first plot.
+- [**Getting Started Tutorial**](https://github.com/ItsMeForLua/fplot/wiki/Getting-Started-Tutorial)**:** A step-by-step guide to creating your first plot.
 
 ## Core Concepts
 
 Understanding these two concepts is key to using `fplot` effectively:
 
-- [**Configuration Options**](P4Wiki.md)**:** This is where you define the overall appearance of your plot, such as its title, labels, size, and output format.
+- [**Configuration Options**](https://github.com/ItsMeForLua/fplot/wiki/Configuration-Options)**:** This is where you define the overall appearance of your plot, such as its title, labels, size, and output format.
 
-- [**Dataset Configuration**](P5Wiki.md)**:** This is where you define the data to be plotted, along with its style, title, and other attributes.
+- [**Dataset Configuration**](https://github.com/ItsMeForLua/fplot/wiki/Dataset-Configuration)**:** This is where you define the data to be plotted, along with its style, title, and other attributes.
 
 ## Advanced Topics
 
 Once you've mastered the basics, you can explore more advanced features:
 
-- [**Advanced Features**](P6Wiki.md)**:** Learn about creating multiplots, adding custom labels and arrows, and more.
+- [**Advanced Features**](https://github.com/ItsMeForLua/fplot/wiki/Advanced-Features)**:** Learn about creating multiplots, adding custom labels and arrows, and more.
 
-    > [**Macros**](P7Wiki.md)**:** A dedicated page for creating various macros
+    > [**Macros**](https://github.com/ItsMeForLua/fplot/wiki/Using-Macros-with-fplot)**:** A dedicated page for creating various macros
 
-- [**Examples**](P8Wiki.md)**:** A gallery of examples showcasing various types of plots you can create with `fplot`.
+- [**Examples**](https://github.com/ItsMeForLua/fplot/wiki/Examples)**:** A gallery of examples showcasing various types of plots you can create with `fplot`.
 
-- [**BioTech**](P9Wiki.md)**:** A gallery of examples showcasing biotech relates plots.
+    > [**BioTech**](https://github.com/ItsMeForLua/fplot/wiki/Biotech-Applications)**:** A gallery of examples showcasing biotech relates plots.
 
 ## Why fplot?
 
